@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .font-ethnocentric {
+    font-family: 'Orbitron', 'Inter', sans-serif;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-stretch: condensed;
+  }
+  
+  .font-ethnocentric-brand {
+    font-family: 'Orbitron', 'Inter', sans-serif;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-stretch: ultra-condensed;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#678FBB] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#5A7BA8] transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-[#678FBB] px-6 py-3 rounded-lg font-semibold border-2 border-[#678FBB] hover:bg-[#678FBB] hover:text-white transition-colors;
+  }
+  
+  .text-gradient {
+    background: linear-gradient(135deg, #678FBB 0%, #556478 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
